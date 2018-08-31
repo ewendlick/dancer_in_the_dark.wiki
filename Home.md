@@ -15,14 +15,14 @@ That being said, there are some things that really need to get cleaned up. First
 1. emit countdown timer to front
 1. If timer reaches 0 end the turn
 1. accept/reject input
-   1.1. Check input for validity (front matches backend, but this needs a unified file)
-   1.2. Attempt action/moves (check move requirements and collision information first) (attemptAdjacent, attemptLine)
-   1.3. Reduce move count if action/move will be successful
-   1.4. update player position via PLAYER class, and pass it into MAP class
-   1.5. Handle event for that tile and possibly end the turn immediately
-   1.6. Perform check for hidden items
-   1.7. redraw map for that player
-   1.8. redraw maps for all other players (to update player positions, new items on the floors), but only for visible squares
-   1.9. if move count is 0, end the turn
+   1. Check input for validity (front matches backend, but this needs a unified file)
+   1. Attempt action/moves (check move requirements and collision information first) (attemptAdjacent, attemptLine)
+   1. Reduce move count if action/move will be successful
+   1. update player position via PLAYER class, and pass it into MAP class
+   1. Handle event for that tile and possibly end the turn immediately
+   1. Perform check for hidden items
+   1. redraw map for that player
+   1. redraw maps for all other players (to update player positions, new items on the floors), but only for visible squares
+   1. if move count is 0, end the turn
 1. emit the turn to all players
 
